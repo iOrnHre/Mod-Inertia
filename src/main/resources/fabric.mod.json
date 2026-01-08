@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "inertia",
+	"version": "${version}",
+	"name": "Inertia",
+	"description": "Inertia introduces slow, long-term progression based on how you play.\nSkills improve through use, fade when neglected, and share a limited pool of investment — encouraging specialization without breaking Minecraft’s balance or identity.",
+	"authors": [
+		"Gvarri Orn"
+	],
+	"contact": {
+		"homepage": "https://gvarri.com/inertia/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/inertia/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.gvarri.mods.inertia.Inertia"
+		],
+		"fabric-datagen": [
+			"com.gvarri.mods.inertia.InertiaDataGenerator"
+		],
+		"client": [
+			"com.gvarri.mods.inertia.InertiaClient"
+		]
+	},
+	"mixins": [
+		"inertia.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
